@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "605082082387",
+    "project_id": "psicologia-65110",
+    "storage_bucket": "psicologia-65110.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:605082082387:android:252718712d7b6e41a9baa6",
+        "android_client_info": {
+          "package_name": "com.example.psicologia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLWV_TPhof4CCwI4OAkOJVOW8AaPmVrAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
